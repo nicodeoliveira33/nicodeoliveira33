@@ -8,11 +8,12 @@ I am a passionate learner currently navigating the 42 curriculum, focused on mas
 
 🚀 My Journey at 42
 
-🔵 C Language (Low-Level & Logic)
+🔵 C Language (Low-Level, Concurrency & Logic)
 * 📗 **Libft**: My own C library, recreating standard libc functions (Completed with 100% ✅)
 * 📘 **Get_next_line**: Mastering file descriptors, stream line management, and static variables (Completed with 100% ✅)
 * 📜 **Ft_printf**: Recreating the standard formatted output printf function (Completed with 100% ✅)
 * 📦 **Push_swap**: Optimizing data sorting on a stack using constrained instruction sets (Completed with 100% ✅)
+* 🧵 **Codexion**: Advanced concurrency simulation implementing POSIX threads, mutexes, condition variables, and strict deadlock prevention / scheduling policies (FIFO/EDF) (Completed with 100% ✅)
 
 🐍 Python, Data Engineering & Architecture
 * 🌀 **A-Maze-ing (v2.2)**: Advanced Maze Generator & Reusable Package (Completed with 100% ✅)
@@ -32,7 +33,8 @@ I am a passionate learner currently navigating the 42 curriculum, focused on mas
 
 🛠️ Tech Stack & Tools
 
-* **Languages**: C (Pointers & Manual Memory Management), Python 3.10+ (Strongly-Typed, OOP & Functional)
+* **Languages**: C (Pointers, Manual Memory Management & Multi-threading), Python 3.10+ (Strongly-Typed, OOP & Functional)
+* **Concurrency & Systems**: POSIX Threads (`pthreads`), Mutexes, Condition Variables, Deadlock Avoidance, Custom Schedulers (FIFO/EDF)
 * **Terminal & UI**: Python `curses` (Terminal User Interfaces & ASCII Rendering)
 * **Packaging & Architecture**: Setuptools/Wheel Packaging (`pip`), Pydantic v2, Factory Pattern, Polymorphic Strategy Patterns
 * **Environment & Automation**: Unix/Linux (Shell, Makefiles), Virtual Environments (`venv`), Dependency Locking (`Poetry`), Dotenv Security
@@ -44,5 +46,3 @@ I am a passionate learner currently navigating the 42 curriculum, focused on mas
 📫 Connect with me:
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicodeoliveira)
 [![github](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nicodeoliveira33)
-
----
