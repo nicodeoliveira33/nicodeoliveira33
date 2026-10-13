@@ -34,11 +34,11 @@ I am a passionate learner currently navigating the 42 curriculum, focused on mas
 🛠️ Tech Stack & Tools
 
 * **Languages**: C (Pointers, Manual Memory Management & Multi-threading), Python 3.10+ (Strongly-Typed, OOP & Functional)
-* **Concurrency & Systems**: POSIX Threads (`pthreads`), Mutexes, Condition Variables, Deadlock Avoidance, Custom Schedulers (FIFO/EDF)
+* **Concurrency & Systems**: POSIX Threads (`pthreads`), Mutexes, Condition Variables, Deadlock Avoidance (Coffman conditions, lock hierarchy), Priority Queues (min-heap), Custom Schedulers (FIFO/EDF)
 * **Terminal & UI**: Python `curses` (Terminal User Interfaces & ASCII Rendering)
 * **Packaging & Architecture**: Setuptools/Wheel Packaging (`pip`), Pydantic v2, Factory Pattern, Polymorphic Strategy Patterns
 * **Environment & Automation**: Unix/Linux (Shell, Makefiles), Virtual Environments (`venv`), Dependency Locking (`Poetry`), Dotenv Security
-* **Quality, Linting & Type Checking**: Norminette, Flake8 (PEP 8 compliance), Mypy (Strict Type Hinting)
+* **Quality, Linting & Type Checking**: Norminette, Valgrind (memcheck & Helgrind), Flake8 (PEP 8 compliance), Mypy (Strict Type Hinting)
 * **Version Control**: Git & GitHub
 
 ---
