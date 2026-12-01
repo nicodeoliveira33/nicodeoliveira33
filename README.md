@@ -5,7 +5,6 @@
 After 20+ years at Lidl Portugal, from store operator to area coordinator, leading teams of 30 to 50 people and optimizing logistics, I moved into software engineering in 2026. I bring the same focus on flow, capacity and efficiency to code: low-level programming, robust architecture, algorithms and applied AI.
 
 🌍 Portuguese (native) · French (fluent) · English (advanced)
-🔎 Open to my first full-time role as a Software Engineer / Developer (remote, hybrid or on-site)
 
 ## 🚀 My Journey at 42
 
