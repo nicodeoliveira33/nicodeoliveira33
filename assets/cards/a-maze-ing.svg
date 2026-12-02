@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 286" width="436" height="286" role="img" aria-label="./a-maze-ing animation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-label="./a-maze-ing animation">
 <title>./a-maze-ing</title>
 <defs><clipPath id="card"><rect width="400" height="250" rx="14"/></clipPath></defs>
-<g transform="translate(18,18)">
 <g clip-path="url(#card)">
 <rect width="400" height="250" fill="#0E1726"/>
 <rect width="400" height="34" fill="#13203A"/>
@@ -14,5 +13,4 @@
 <text x="200" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#9FB0C8" xml:space="preserve">Maze generator and solver (pip package)</text>
 </g>
 <rect x=".75" y=".75" width="398.5" height="248.5" rx="14" fill="none" stroke="#2A3B57" stroke-width="1.5"/>
-</g>
 </svg>
