@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-label="./call_me_maybe animation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 286" width="436" height="286" role="img" aria-label="./call_me_maybe animation">
 <title>./call_me_maybe</title>
 <defs><clipPath id="c1"><rect x="26" y="98" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.0400;0.1050;1" values="0;0;11.8;11.8"/></rect></clipPath><clipPath id="c2"><rect x="26" y="118" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1150;0.1800;1" values="0;0;214.6;214.6"/></rect></clipPath><clipPath id="c3"><rect x="26" y="138" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1900;0.2550;1" values="0;0;261.4;261.4"/></rect></clipPath><clipPath id="c4"><rect x="26" y="158" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.2650;0.3300;1" values="0;0;11.8;11.8"/></rect></clipPath><clipPath id="c5"><rect x="26" y="98" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5400;0.6050;1" values="0;0;11.8;11.8"/></rect></clipPath><clipPath id="c6"><rect x="26" y="118" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6150;0.6800;1" values="0;0;238.0;238.0"/></rect></clipPath><clipPath id="c7"><rect x="26" y="138" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6900;0.7550;1" values="0;0;238.0;238.0"/></rect></clipPath><clipPath id="c8"><rect x="26" y="158" width="0" height="20"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.7650;0.8300;1" values="0;0;11.8;11.8"/></rect></clipPath><clipPath id="card"><rect width="400" height="250" rx="14"/></clipPath></defs>
+<g transform="translate(18,18)">
 <g clip-path="url(#card)">
 <rect width="400" height="250" fill="#0E1726"/>
 <rect width="400" height="34" fill="#13203A"/>
@@ -13,4 +14,5 @@
 <text x="200" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#9FB0C8" xml:space="preserve">Tiny LLM, always valid JSON function calls</text>
 </g>
 <rect x=".75" y=".75" width="398.5" height="248.5" rx="14" fill="none" stroke="#2A3B57" stroke-width="1.5"/>
+</g>
 </svg>
