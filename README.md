@@ -28,7 +28,7 @@
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/libft"><img src="assets/cards/libft.svg" width="400" alt="libft"/></a>
 </td>
 <td valign="middle">
@@ -45,7 +45,7 @@ My own C library, recreating standard <code>libc</code> functions.
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Get_next_line"><img src="assets/cards/get_next_line.svg" width="400" alt="get_next_line"/></a>
 </td>
 <td valign="middle">
@@ -62,7 +62,7 @@ Reads a file one line at a time: file descriptors, stream line management and st
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/ft_printf"><img src="assets/cards/ft_printf.svg" width="400" alt="ft_printf"/></a>
 </td>
 <td valign="middle">
@@ -79,7 +79,7 @@ Recreating the standard formatted output <code>printf</code> function.
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Push_swap"><img src="assets/cards/push_swap.svg" width="400" alt="push_swap"/></a>
 </td>
 <td valign="middle">
@@ -96,7 +96,7 @@ Optimizing data sorting on a stack using a constrained instruction set.
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Codexion"><img src="assets/cards/codexion.svg" width="400" alt="codexion"/></a>
 </td>
 <td valign="middle">
@@ -115,7 +115,7 @@ Advanced concurrency simulation with POSIX threads, mutexes and condition variab
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Born2beRoot"><img src="assets/cards/born2beroot.svg" width="400" alt="born2beroot"/></a>
 </td>
 <td valign="middle">
@@ -134,7 +134,7 @@ Headless Debian 12 server in a virtual machine: LVM partitioning, SSH, UFW firew
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Python-for-Data-Science-Piscine-42-Lisboa"><img src="assets/cards/python_piscine.svg" width="400" alt="python_piscine"/></a>
 </td>
 <td valign="middle">
@@ -151,7 +151,7 @@ Ten modules on Python fundamentals, clean architecture and data validation: OOP,
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/a_maze_ing"><img src="assets/cards/a-maze-ing.svg" width="400" alt="a-maze-ing"/></a>
 </td>
 <td valign="middle">
@@ -168,7 +168,7 @@ Maze generator and interactive terminal visualizer with <code>curses</code> (cus
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/Fly-in"><img src="assets/cards/fly-in.svg" width="400" alt="fly-in"/></a>
 </td>
 <td valign="middle">
@@ -185,7 +185,7 @@ Moves a fleet of drones through a graph of zones in the fewest turns, respecting
 
 <table>
 <tr>
-<td width="420" valign="middle" align="center">
+<td width="300" valign="middle" align="center">
 <a href="https://github.com/nicodeoliveira33/call-me-maybe"><img src="assets/cards/call_me_maybe.svg" width="400" alt="call_me_maybe"/></a>
 </td>
 <td valign="middle">
